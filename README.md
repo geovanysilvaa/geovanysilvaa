@@ -27,7 +27,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS) no IFPI**, com f
 - 🔧 Crio **APIs REST** com **TypeScript, Node.js e Express**
 - 🧱 Aplico **Clean Architecture** e **arquitetura em camadas** (Controller → Service → Repository)
 - 🤖 Tenho experiência na criação de **bots** e em **automações com n8n**
-- 🧪 Escrevo **testes unitários**, **de integração**, **de componentes** e **de hooks**
+- 🧪 Escrevo **testes unitários**, **de integração**, **de componentes** e **de hooks**, e **testes E2E mobile com Maestro**
 - 🧩 Utilizo **padrões de projeto** como Repository, Service Layer, Dependency Injection e DTO
 - 🔐 Uso **bcrypt** para hash de senhas e validação segura no login
 - 🗄️ Modelo e consulto bancos **MySQL**, **PostgreSQL** e **SQLite** com **Prisma**, com **MySQL** como meu banco principal
@@ -73,6 +73,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS) no IFPI**, com f
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)
+![Maestro](https://img.shields.io/badge/Maestro-6C47FF?style=for-the-badge)
 
 **Automação & DevOps**
 
@@ -158,6 +159,7 @@ docker compose up -d
 | **Integração** | Rotas da API, repositórios e banco de dados |
 | **Componentes** | Renderização e comportamento de componentes React |
 | **Hooks** | Lógica de estado e efeitos de custom hooks |
+| **E2E mobile (Maestro)** | Fluxos completos do app React Native, como login, cadastro e navegação |
 
 ---
 
@@ -236,7 +238,7 @@ docker compose up -d
 - 🏛️ **Clean Architecture**, **MVVM** e **padrões de projeto**
 - 🐳 **Docker** e **Docker Compose**
 - 🤖 **Bots** e fluxos avançados no **n8n**
-- 🧪 **Testes** (unitário, integração, componentes e hooks)
+- 🧪 **Testes** (unitário, integração, componentes, hooks e E2E com Maestro)
 - 🐍 **Python** (automação, scripts e estruturas de dados)
 - 🚀 **Deploy** de APIs e boas práticas de projeto
 - 🗣️ **Inglês** técnico e conversação
