@@ -30,10 +30,10 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS) no IFPI**, com f
 - 🔐 Uso **bcrypt** para hash de senhas e conheço **JWT** e **OAuth**
 - 🗄️ Modelo e consulto bancos **MySQL** e **PostgreSQL** com **Prisma ORM** e **Supabase**
 - 🐳 Uso **Docker** (Dockerfile, Compose, volumes e redes) para containerizar APIs e bancos
-- ⚛️ Desenvolvo interfaces com **React**, **Vite** e **TypeScript**, e apps mobile com **React Native** e **Expo**
+- ⚛️ Desenvolvo interfaces com **React**, **Vite**, **TypeScript** e **Tailwind CSS**, e apps mobile com **React Native** e **Expo**
 - 🧪 Escrevo **testes unitários, de integração, de componentes e de hooks** (Jest e React Testing Library) e **testes E2E mobile com Maestro**
 - 🤖 Crio **automações e bots no Telegram com n8n**, usando webhooks e integração de APIs
-- ☁️ Publico aplicações na **Vercel**, **Render** e **Cloudflare**
+- ☁️ Publico aplicações na **Vercel**, **Render** e **GuaraCloud**
 - 🎨 Prototipo interfaces no **Figma** seguindo o **Material Design**
 - 💼 **Buscando oportunidade de estágio** para aplicar e expandir meus conhecimentos
 
@@ -57,11 +57,13 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS) no IFPI**, com f
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
 **Frontend & Mobile**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 
@@ -82,9 +84,10 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS) no IFPI**, com f
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![GuaraCloud](https://img.shields.io/badge/GuaraCloud-2C5364?style=for-the-badge)
 
 **Design & Ferramentas**
 
@@ -92,6 +95,8 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS) no IFPI**, com f
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Insomnia](https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white)
 ![WSL](https://img.shields.io/badge/WSL_2-0078D6?style=for-the-badge&logo=windows&logoColor=white)
@@ -128,9 +133,11 @@ src/
 ### Padrões e documentação
 
 - 🧩 **Padrões de projeto:** Adapter, Observer e Repository
+- 🧼 **Princípios SOLID**
 - 📝 **ADRs** (Architecture Decision Records) para registrar decisões de arquitetura
 - 📐 **UML:** casos de uso, diagramas de classes e **DER** para modelagem de banco
 - 📋 Requisitos funcionais, não funcionais e regras de negócio
+- 🔁 Metodologias ágeis (**Scrum** e **Kanban**), backlog e refatoração
 
 ---
 
@@ -170,11 +177,11 @@ docker compose up -d
   <tr>
     <td valign="top" width="33%">
       <h4>🌐 Front-end</h4>
-      HTML, CSS, JavaScript, TypeScript, React, Vite, componentização, hooks (<code>useState</code>, <code>useEffect</code> e personalizados), consumo de APIs, LocalStorage
+      HTML, CSS, JavaScript, TypeScript, React, Vite, React Router, Tailwind CSS, Design System, Formik, componentização, hooks (<code>useState</code>, <code>useEffect</code> e personalizados), consumo de APIs, LocalStorage
     </td>
     <td valign="top" width="33%">
       <h4>⚙️ Back-end</h4>
-      Node.js, Express, APIs REST, rotas, controllers, services, repositories, middlewares, DTOs, bcrypt, JWT, OAuth
+      Node.js, Express, APIs REST, HTTP, rotas, controllers, services, repositories, middlewares, DTOs, bcrypt, JWT, OAuth
     </td>
     <td valign="top" width="33%">
       <h4>🐍 Python</h4>
@@ -184,7 +191,7 @@ docker compose up -d
   <tr>
     <td valign="top">
       <h4>🗄️ Banco de Dados</h4>
-      DER, modelagem, chaves primárias e estrangeiras, SQL (SELECT, INSERT, UPDATE, DELETE), JOINs, GROUP BY, ORDER BY, funções de agregação, MySQL, PostgreSQL, Prisma ORM, Supabase
+      DER, modelagem, normalização, álgebra relacional, SQL (DDL, DML, DQL, DCL, TCL), JOINs, agregações, MySQL, PostgreSQL, Prisma ORM, Supabase, noções de NoSQL (Redis)
     </td>
     <td valign="top">
       <h4>📱 Mobile</h4>
@@ -192,21 +199,35 @@ docker compose up -d
     </td>
     <td valign="top">
       <h4>🧩 Programação Orientada a Objetos</h4>
-      Classes, objetos, atributos, métodos, encapsulamento, herança, polimorfismo
+      Classes, objetos, encapsulamento, herança, polimorfismo, abstração, interfaces, composição
     </td>
   </tr>
   <tr>
     <td valign="top">
       <h4>🧱 Estruturas de Dados</h4>
-      Listas, listas encadeadas e duplamente encadeadas, filas, filas de prioridade, árvores, árvores binárias, grafos (ponderados e subgrafos), complexidade
+      Listas encadeadas, filas, árvores (binárias, AVL, B e B+), grafos, Merge Sort, notação Big O
     </td>
     <td valign="top">
-      <h4>🖥️ Arquitetura de Computadores</h4>
-      Organização de computadores, hardware, processador, memória, representação de dados, conceitos de baixo nível, Logisim
+      <h4>🖥️ Arquitetura e Sistemas Operacionais</h4>
+      Hardware, álgebra booleana, portas lógicas, Logisim, processos, threads, escalonamento, memória e sistemas de arquivos
     </td>
     <td valign="top">
       <h4>☁️ Cloud e Deploy</h4>
-      Cloudflare, Vercel, Render, publicação de aplicações
+      GuaraCloud, Vercel, Render, publicação de aplicações
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>🌐 Redes de Computadores</h4>
+      Camadas de rede, protocolos, DNS, Ethernet, Wi-Fi, sockets, Cisco Packet Tracer
+    </td>
+    <td valign="top">
+      <h4>🤖 Inteligência Artificial</h4>
+      Lógica fuzzy, perceptron, algoritmos de busca, fundamentos de redes neurais
+    </td>
+    <td valign="top">
+      <h4>💻 Fundamentos</h4>
+      Algoritmos, lógica de programação, recursão e sistemas de numeração
     </td>
   </tr>
 </table>
@@ -263,15 +284,11 @@ docker compose up -d
 
 ## 🌱 Aprendendo agora
 
-- 🧼 **Clean Code**, **SOLID** e **refatoração**
-- 🔍 **ESLint** e **Prettier**
-- 📄 **Swagger/OpenAPI**
-- ⚙️ **GitHub Actions** e **CI/CD**
+- 🧼 **Clean Code**
 - 🗄️ **SQL avançado**
 - 🐧 **Linux**
 - 🐍 Bibliotecas avançadas de **Python**
-- 🤖 **Inteligência Artificial** (conceitos, aplicações e ferramentas para desenvolvimento)
-- 🌐 **Redes de computadores** (conceitos, comunicação e protocolos)
+- 🤖 **Inteligência Artificial** (redes neurais avançadas e ferramentas para desenvolvimento)
 - 🗣️ **Inglês** técnico e comunicação
 
 ---
