@@ -33,6 +33,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS) no IFPI**, com f
 - ⚛️ Desenvolvo interfaces com **React**, **Vite**, **TypeScript** e **Tailwind CSS**, e apps mobile com **React Native** e **Expo**
 - 🧪 Escrevo **testes unitários, de integração, de componentes e de hooks** (Jest e React Testing Library) e **testes E2E mobile com Maestro**
 - 🤖 Crio **automações e bots no Telegram com n8n**, usando webhooks e integração de APIs
+- ⚙️ Uso **CI/CD** com **GitHub Actions**
 - ☁️ Publico aplicações na **Vercel**, **Render** e **GuaraCloud**
 - 🎨 Prototipo interfaces no **Figma** seguindo o **Material Design**
 - 💼 **Buscando oportunidade de estágio** para aplicar e expandir meus conhecimentos
@@ -213,7 +214,7 @@ docker compose up -d
     </td>
     <td valign="top">
       <h4>☁️ Cloud e Deploy</h4>
-      GuaraCloud, Vercel, Render, publicação de aplicações
+      CI/CD, GitHub Actions, GuaraCloud, Vercel, Render, publicação de aplicações
     </td>
   </tr>
   <tr>
